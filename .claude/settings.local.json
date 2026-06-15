@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "WebFetch(domain:textures.neocities.org)",
+      "Bash(curl -s --max-time 15 \"https://world.openfoodfacts.org/cgi/search.pl?search_terms=bread&page_size=3&fields=product_name,image_front_url&json=1\")",
+      "Bash(echo \"---EXIT $?---\")",
+      "Bash(python3 *)",
+      "Bash(node --check src/textures.js)",
+      "Bash(node --check src/main.js)",
+      "Bash(curl -s --max-time 20 \"https://api.polyhaven.com/assets?type=textures&categories=metal\")",
+      "Bash(curl -s --max-time 20 \"https://api.polyhaven.com/assets?type=hdris&categories=night\")",
+      "Bash(curl -s --max-time 20 \"https://api.polyhaven.com/files/metal_plate\")",
+      "Bash(curl -s --max-time 20 \"https://api.polyhaven.com/files/modern_buildings_night\")",
+      "Bash(node --check /home/ggosh/lost-supermarket/src/main.js)",
+      "Bash(node --check /home/ggosh/lost-supermarket/src/textures.js)",
+      "Bash(node --check src/audio.js)",
+      "Bash(curl -s -o /dev/null -w \"screens/0.jpg -> %{http_code}\\\\n\" http://localhost:5174/tex/screens/0.jpg)",
+      "Bash(curl -s --max-time 20 \"https://api.waifu.pics/sfw/waifu\")",
+      "Bash(echo \"exit $?\")",
+      "Bash(curl -s --max-time 20 \"https://nekos.best/api/v2/neko\")",
+      "Bash(curl -s -o /dev/null -w \"screens/0.png -> %{http_code}\\\\n\" http://localhost:5174/tex/screens/0.png)",
+      "Bash(ffprobe -v error -select_streams v:0 -show_entries stream=width,height,duration,r_frame_rate -of default=noprint_wrappers=1 \"/home/ggosh/downloads/patrick-star-patrick.mp4\")",
+      "Bash(curl -s -o /dev/null -w \"patrick.gif -> %{http_code}\\\\n\" http://localhost:5174/gif/patrick.gif)"
+    ]
+  }
+}
